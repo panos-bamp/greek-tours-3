@@ -276,7 +276,7 @@ function ServicesSection() {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
-            <Link key={index} href={service.link} className="service-card">
+            <Link key={index} href={service.link} className="service-card group">
               <div className="relative h-56 overflow-hidden">
                 <Image
                   src={service.image}
@@ -323,7 +323,7 @@ function DestinationsSection() {
             { name: "Thessaloniki Airport", country: "Greece", image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80" },
             { name: "Zakynthos Airport", country: "Greece", image: "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=600&q=80" },
           ].map((dest, index) => (
-            <Link key={index} href={`/destinations/${dest.name.toLowerCase().replace(/\s+/g, '-')}`} className="destination-card">
+            <Link key={index} href={`/destinations/${dest.name.toLowerCase().replace(/\s+/g, '-')}`} className="destination-card group">
               <div className="relative h-56">
                 <Image
                   src={dest.image}
